@@ -28,8 +28,8 @@ optdepends=(
 options=('!strip' '!debug')
 noextract=("whatRust_${pkgver}_amd64.deb")
 source=(
-  "whatRust_${pkgver}_amd64.deb::https://github.com/karem505/whatRust/releases/download/v${pkgver}/whatRust_${pkgver}_amd64.deb"
-  "${pkgname}-${pkgver}-LICENSE::https://raw.githubusercontent.com/karem505/whatRust/v${pkgver}/LICENSE"
+  "whatRust_${pkgver}_amd64.deb::https://github.com/karem505/whatRust/releases/download/v0.7.1/whatRust_0.7.1_amd64.deb"
+  "${pkgname}-${pkgver}-LICENSE::https://raw.githubusercontent.com/karem505/whatRust/v0.7.1/LICENSE"
 )
 sha256sums=(
   '1deee9053da49209659e8d6f966e106672fbd850ff27a9a20e8f4d87436a9442'
